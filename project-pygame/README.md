@@ -1,21 +1,22 @@
-# 🎮 Game Name
+# 🎮 Neon Dodge: Survival Arena
 
-> **One sentence:** what's the goal of the game?
+> **Dodge falling neon obstacles, collect gold orbs, and survive as the speed increases.**
 
-**Tool:** Pygame · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+**Tool:** Pygame · **Made by:** Divyadharshini (711726ucy115) · **Event:** Buildathon 2
 
 ## 🕹️ How to play
+
 | Key | Action |
 |---|---|
-| ← → ↑ ↓ | Move |
-| SPACE | Start / restart |
+| `←` `→` `↑` `↓` | Move player across the arena |
+| `SPACE` | Start / restart |
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+- **Progressive Difficulty:** Enemy spawn rate and falling speed automatically increase every 50 points.
+- **Bonus Gold Orbs:** Collecting randomly spawning gold orbs awards +25 bonus points.
+- **Live HUD & High Score:** Tracks current score, level, and session high score across restarts.
 
-## ▶️ How to run
+## 🖥️ How to run
 ```powershell
 # Install the library this game needs
 pip install -r requirements.txt
@@ -24,11 +25,11 @@ pip install -r requirements.txt
 python game.py
 ```
 
-## 📸 Screenshot
-![screenshot](screenshot.png)
+
 
 ## 🧠 What I learned
-- ...
+- How to structure a Pygame loop using clean game states (`start`, `playing`, and `game_over`).
+- How to handle 2D collision detection using `pygame.Rect.colliderect()` and dynamically scale game difficulty.
 
-## 🔮 What I'd add next
-- ...
+## 🚀 What I'd add next
+- Add sound effects for collecting orbs and game-over collisions, plus temporary shield power-ups.
