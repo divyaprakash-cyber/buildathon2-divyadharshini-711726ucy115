@@ -1,15 +1,17 @@
-# 🚀 Project Name
+# 💰 PocketLedger - Student Expense & Budget Tracker
 
-> **One sentence:** what does it do, and who is it for?
+> A personal finance dashboard that helps students track daily expenses and stay within their monthly budget.
 
-**Tool:** Streamlit · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+- **Tool:** Streamlit
+- **Made by:** Divyadharshini (711726ucy115)
+- **Event:** Buildathon 2
 
-## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+## Features
+- Set and adjust a monthly budget from the sidebar
+- Add daily expenses by item, category, and amount
+- View real-time metrics (budget, total spent, remaining balance) and a category spending bar chart
 
-## ▶️ How to run
+## How to run
 ```powershell
 # Install the library this project needs
 pip install -r requirements.txt
@@ -18,11 +20,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 📸 Screenshot
-![screenshot](screenshot.png)
 
-## 🧠 What I learned
-- ...
-
-## 🔮 What I'd add next
-- ...
+## What I learned
+- Managing persistent data across reruns using `st.session_state`
+- Building interactive forms, sidebar controls, and layout columns in Streamlit
+- Visualizing grouped data cleanly with Pandas and `st.bar_chart`
