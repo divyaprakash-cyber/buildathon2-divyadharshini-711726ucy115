@@ -9,3 +9,31 @@ Task: two buttons, +1 and Reset. The count must NOT reset by itself when you cli
 4. Push your practice (see the end of 03-PRACTICE.md).
 """
 # Put the code from the guide here (start with: import streamlit as st).
+import streamlit as st
+
+st.title("🔢 Counter with Reset")
+
+# Initialize count in session_state so it persists across clicks
+if "count" not in st.session_state:
+    st.session_state.count = 0
+
+# Display current count
+st.metric("Current Count", st.session_state.count)
+
+# Buttons in columns (+1, -1 "Your turn", and Reset)
+col1, col2, col3 = st.columns(3)
+
+with col1:
+    if st.button("➕ +1", use_container_width=True):
+        st.session_state.count += 1
+        st.rerun()
+
+with col2:
+    if st.button("➖ -1", use_container_width=True):
+        st.session_state.count -= 1
+        st.rerun()
+
+with col3:
+    if st.button("🔄 Reset", use_container_width=True):
+        st.session_state.count = 0
+        st.rerun()
